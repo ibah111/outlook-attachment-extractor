@@ -1,0 +1,11 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: outlook-attach-extractor
+    environment:
+      NODE_ENV: production
+      PORT: 45044
+    ports:
+      - "45044:45044"
